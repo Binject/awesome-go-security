@@ -149,6 +149,7 @@ Pulled from collections such as [awesome-go](https://github.com/avelino/awesome-
 * [gopassivedns](https://github.com/Phillipmartin/gopassivedns) - PassiveDNS in Go.
 * [nfp](https://github.com/awgh/nfp) - Network Finger Printer.
 * [GoByte](https://github.com/afifhaziq/GoByte) - A fast PCAP parser for deep learning in network traffic classification/intrusion detection system.
+* [agent-network-access-probe](https://github.com/trustabl/agent-network-access-probe) - Runs an AI agent tool in an isolated sandbox, records the network destinations it reaches, and drafts a least-privilege OpenShell network policy from that evidence.
 
 
 ## Exploit Development
@@ -241,6 +242,7 @@ Pulled from collections such as [awesome-go](https://github.com/avelino/awesome-
 * [go-diff](https://github.com/sergi/go-diff) - Diff, match and patch text in Go.
 * [gosec](https://github.com/securego/gosec) - Inspects source code for security problems by scanning the Go AST.
 * [golangci-lint](https://github.com/golangci/golangci-lint) - Concurrently run Go lint tools and normalise their output.
+* [agent-reliability-analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic scanner for reliability and security misconfigurations in AI agent and MCP server code, with targeted fixes.
 
 
 ## Assembly

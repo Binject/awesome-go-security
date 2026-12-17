@@ -126,6 +126,7 @@ Pulled from collections such as [awesome-go](https://github.com/avelino/awesome-
 * [madns](https://github.com/awgh/madns) - DNS server for pentesters.
 * [rescope](https://github.com/root4loot/rescope) - Parse scope definitions to Burp Suite / ZAP compatible formats for import.
 * [Wuzz](https://github.com/asciimoo/wuzz) - Interactive cli tool for HTTP inspection.
+* [BotRange](https://github.com/WebDecoy/botrange) - Tests which automated clients (curl, a Chrome TLS-fingerprinted HTTP client, fake crawlers, chromedp-driven Chrome) a site's bot defenses allow, challenge or block.
 
 ## Network Scanners
 

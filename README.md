@@ -229,6 +229,7 @@ Pulled from collections such as [awesome-go](https://github.com/avelino/awesome-
 
 * [kube-auto-analyzer](https://github.com/nccgroup/kube-auto-analyzer) - Kubernetes Auto Analyzer.
 * [amicontained](https://github.com/genuinetools/amicontained) - Container introspection tool.
+* [sockguard](https://github.com/CodesWhat/sockguard) - Default-deny Docker socket proxy with request body inspection and audit logs.
 
 ## Data Parsing
 

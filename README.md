@@ -27,6 +27,7 @@ Pulled from collections such as [awesome-go](https://github.com/avelino/awesome-
 * [go-peer](https://github.com/number571/go-peer) - A software library for creating secure and anonymous decentralized systems.
 * [pilot-protocol](https://github.com/TeoSlayer/pilotprotocol) - Overlay network with encrypt-by-default (X25519 + AES-256-GCM), Ed25519 identities, and mutual trust handshake over encrypted UDP tunnels.
 * [gost-crypto](https://github.com/rekurt/gost-crypto) - Go library for GOST signatures, Streebog hashing, and Kuznechik/Magma encryption via OpenSSL gost-engine.
+* [nyxsynth-pqc-x402-bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) - Zero-dependency Go 1.27 stdlib NIST FIPS 204 (ML-DSA-65) benchmark and HTTP 402 5-voucher batching toolkit.
 
 ## Packers / Obfuscators
 

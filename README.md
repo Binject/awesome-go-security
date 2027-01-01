@@ -100,6 +100,7 @@ Pulled from collections such as [awesome-go](https://github.com/avelino/awesome-
 
 * [beego-security-headers](https://github.com/gosecguy/beego-security-headers) - Beego framework filter for easy security headers management.
 * [badactor](https://github.com/jaredfolkins/badactor) - An in-memory application driven jailer written in Go.
+* [go-safedial](https://github.com/angellr21/go-safedial) - Zero-dependency Go 1.24 SSRF-proof `DialContext` (single-lookup IP pinning, IPv4-mapped IPv6/6to4/Teredo/NAT64/CGNAT blocking, custom CIDR denylists) and loopback HTTP/CONNECT egress proxy with RFC 9110 hop-by-hop stripping for AI agents, MCP servers, and headless browsers.
 * [goth](https://github.com/markbates/goth) - Provides a simple, clean, and idiomatic way to use OAuth and OAuth2. Handles multiple providers out of the box.
 * [hsts](https://github.com/StalkR/hsts) - Go HTTP Strict Transport Security library.
 * [httpauth](https://github.com/goji/httpauth) - HTTP Authentication middleware.
